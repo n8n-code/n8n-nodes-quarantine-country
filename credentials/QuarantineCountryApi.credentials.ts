@@ -8,7 +8,7 @@ import type {
 export class QuarantineCountryApi implements ICredentialType {
 	name = 'N8nDevQuarantineCountryApi';
 
-	displayName = 'quarantine-country API';
+	displayName = 'Quarantine Country API';
 
 	icon: Icon = { light: 'file:../nodes/QuarantineCountry/quarantine-country.svg', dark: 'file:../nodes/QuarantineCountry/quarantine-country.dark.svg' };
 
@@ -22,7 +22,7 @@ export class QuarantineCountryApi implements ICredentialType {
 			default: '',
 			required: true,
 			placeholder: 'https://api.example.com',
-			description: 'The base URL of your quarantine-country API server',
+			description: 'The base URL of your Quarantine Country API server',
 		},
 		{
 			displayName: 'API Key',
